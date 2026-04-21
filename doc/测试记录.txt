@@ -1,0 +1,278 @@
+base:
+第一次：
+sum = 1.13072e+09
+Elapsed(sum): 563.34 ms
+----------------------------------------
+max = 9.33377
+Elapsed(max): 523.456 ms
+----------------------------------------
+Elapsed(sort): 44114.2 ms
+
+第二次：
+sum = 1.13072e+09
+Elapsed(sum): 571.368 ms
+----------------------------------------
+max = 9.33377
+Elapsed(max): 526.41 ms
+----------------------------------------
+Elapsed(sort): 43844.3 ms
+
+第三次：
+sum = 1.13072e+09
+Elapsed(sum): 571.554 ms
+----------------------------------------
+max = 9.33377
+Elapsed(max): 516.18 ms
+----------------------------------------
+Elapsed(sort): 44486.4 ms
+
+第四次：
+sum = 1.13072e+09
+Elapsed(sum): 563.298 ms
+----------------------------------------
+max = 9.33377
+Elapsed(max): 586.738 ms
+----------------------------------------
+Elapsed(sort): 44287.6 ms
+
+第五次：
+sum = 1.13072e+09
+Elapsed(sum): 569.072 ms
+----------------------------------------
+max = 9.33377
+Elapsed(max): 557.311 ms
+----------------------------------------
+Elapsed(sort): 45025.5 ms
+
+mul
+第一次：
+sum = 1.13072e+09
+Elapsed(sum): 58.7815 ms
+----------------------------------------
+max = 9.33377
+Elapsed(max): 52.8761 ms
+----------------------------------------
+Elapsed(sort): 7381.35 ms
+
+第二次：
+mul_test.exe
+sum = 1.13072e+09
+Elapsed(sum): 56.0032 ms
+----------------------------------------
+max = 9.33377
+Elapsed(max): 46.5583 ms
+----------------------------------------
+Elapsed(sort): 6240.07 ms
+
+第三次：
+sum = 1.13072e+09
+Elapsed(sum): 53.4138 ms
+----------------------------------------
+max = 9.33377
+Elapsed(max): 46.5094 ms
+----------------------------------------
+Elapsed(sort): 5833.02 ms
+
+第四次：
+sum = 1.13072e+09
+Elapsed(sum): 59.4251 ms
+----------------------------------------
+max = 9.33377
+Elapsed(max): 46.9734 ms
+----------------------------------------
+Elapsed(sort): 6344.59 ms
+
+第五次：
+sum = 1.13072e+09
+Elapsed(sum): 57.1346 ms
+----------------------------------------
+max = 9.33377
+Elapsed(max): 47.5364 ms
+----------------------------------------
+Elapsed(sort): 6473.97 ms
+
+SIMD：
+第一次：
+sum = 1.07374e+09
+Elapsed(sum): 107.972 ms
+----------------------------------------
+max = 9.24968
+Elapsed(max): 115.069 ms
+----------------------------------------
+Elapsed(sort): 32069.5 ms
+
+第二次：
+sum = 1.07374e+09
+Elapsed(sum): 94 ms
+----------------------------------------
+max = 9.24968
+Elapsed(max): 97.1933 ms
+----------------------------------------
+Elapsed(sort): 30089.2 ms
+
+第三次：
+sum = 1.07374e+09
+Elapsed(sum): 96.5329 ms
+----------------------------------------
+max = 9.24968
+Elapsed(max): 95.2009 ms
+----------------------------------------
+Elapsed(sort): 29916.8 ms
+
+第四次：
+sum = 1.07374e+09
+Elapsed(sum): 94.2893 ms
+----------------------------------------
+max = 9.24968
+Elapsed(max): 120.847 ms
+----------------------------------------
+Elapsed(sort): 31774.8 ms
+
+第五次：
+sum = 1.07374e+09
+Elapsed(sum): 81.4415 ms
+----------------------------------------
+max = 9.24968
+Elapsed(max): 85.5934 ms
+----------------------------------------
+Elapsed(sort): 33075.4 ms
+
+
+SIMD_mul
+第一次：
+sum = 1.13355e+09
+Elapsed(sum): 22.776 ms
+----------------------------------------
+max = 9.24968
+Elapsed(max): 18.3543 ms
+----------------------------------------
+Elapsed(sort): 5504.29 ms
+
+第二次：
+sum = 1.13356e+09
+Elapsed(sum): 24.0734 ms
+----------------------------------------
+max = 9.24968
+Elapsed(max): 17.7914 ms
+----------------------------------------
+Elapsed(sort): 5384.13 ms
+
+第三次：
+sum = 1.13356e+09
+Elapsed(sum): 21.368 ms
+----------------------------------------
+max = 9.24968
+Elapsed(max): 20.2428 ms
+----------------------------------------
+Elapsed(sort): 6353.88 ms
+
+第四次：
+sum = 1.13356e+09
+Elapsed(sum): 26.5923 ms
+----------------------------------------
+max = 9.24968
+Elapsed(max): 19.6778 ms
+----------------------------------------
+Elapsed(sort): 5261.29 ms
+
+第五次：
+sum = 1.13356e+09
+Elapsed(sum): 34.9345 ms
+----------------------------------------
+max = 9.24968
+Elapsed(max): 17.0764 ms
+----------------------------------------
+Elapsed(sort): 5630.04 ms
+
+maxSpeedUP
+第一次
+[Recv] Waiting for incoming data...
+[Server] Local maxSpeedUP = 9.24968
+[Client] max = 9.09587, elapsed = 13.4755 ms
+[Compare] Overall larger max = 9.24968
+[Time] Total time (recv + local compute) = 15.1782 ms
+
+第二次
+[Recv] Waiting for incoming data...
+[Server] Local maxSpeedUP = 9.24968
+[Client] max = 9.09587, elapsed = 11.7521 ms
+[Compare] Overall larger max = 9.24968
+[Time] Total time (recv + local compute) = 13.6874 ms
+
+第三次
+[Recv] Waiting for incoming data...
+[Server] Local maxSpeedUP = 9.24968
+[Client] max = 9.09587, elapsed = 10.6354 ms
+[Compare] Overall larger max = 9.24968
+[Time] Total time (recv + local compute) = 14.1568 ms
+
+第四次
+[Recv] Waiting for incoming data...
+[Server] Local maxSpeedUP = 9.24968
+[Client] max = 9.09587, elapsed = 10.6678 ms
+[Compare] Overall larger max = 9.24968
+[Time] Total time (recv + local compute) = 12.2918 ms
+
+第五次
+[Recv] Waiting for incoming data...
+[Server] Local maxSpeedUP = 9.24968
+[Client] max = 9.09587, elapsed = 12.4027 ms
+[Compare] Overall larger max = 9.24968
+[Time] Total time (recv + local compute) = 13.615 ms
+
+sumSpeedUP
+第一次
+[Recv] Waiting for incoming data...
+[Server] Local maxSpeedUP = 5.83524e+08
+[Client] sum = 5.41836e+08, elapsed = 11.6044 ms
+[Compare] Overall larger sum = 1.12536e+09
+[Time] Total time (recv + local compute) = 14.6829 ms
+
+第二次’
+[Recv] Waiting for incoming data...
+[Server] Local maxSpeedUP = 5.83522e+08
+[Client] sum = 5.41836e+08, elapsed = 12.2936 ms
+[Compare] Overall larger sum = 1.12536e+09
+[Time] Total time (recv + local compute) = 15.0525 ms
+
+第三次
+[Recv] Waiting for incoming data...
+[Server] Local maxSpeedUP = 5.83523e+08
+[Client] sum = 5.41836e+08, elapsed = 11.4541 ms
+[Compare] Overall larger sum = 1.12536e+09
+[Time] Total time (recv + local compute) = 11.8794 ms
+
+第四次
+[Recv] Waiting for incoming data...
+[Server] Local maxSpeedUP = 5.83522e+08
+[Client] sum = 5.41836e+08, elapsed = 12.0064 ms
+[Compare] Overall larger sum = 1.12536e+09
+[Time] Total time (recv + local compute) = 16.3195 ms
+
+第五次
+[Recv] Waiting for incoming data...
+[Server] Local maxSpeedUP = 5.83522e+08
+[Client] sum = 5.41837e+08, elapsed = 12.5608 ms
+[Compare] Overall larger sum = 1.12536e+09
+[Time] Total time (recv + local compute) = 14.4655 ms
+
+sortSpeedUP
+第一次
+[Server] Client elapsed_ms = 1201.82 ms
+[Time] Total time (recv + local compute + merge) = 4042.08 ms
+
+第二次
+[Server] Client elapsed_ms = 1400.78 ms
+[Time] Total time (recv + local compute + merge) = 4161.81 ms
+
+第三次
+[Server] Client elapsed_ms = 1157.65 ms
+[Time] Total time (recv + local compute + merge) = 3781.46 ms
+
+第四次
+[Server] Client elapsed_ms = 1146.19 ms
+[Time] Total time (recv + local compute + merge) = 4182.27 ms
+
+第五次
+[Server] Client elapsed_ms = 1114.01 ms
+[Time] Total time (recv + local compute + merge) = 3984.36 ms
